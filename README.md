@@ -1,8 +1,8 @@
-# Portfolio · Syed Mohammad Saad
+# Portfolio · Syed Mohammed Saad
 
-Personal site of Syed Mohammad Saad, software engineer in Pune: **https://syedmdsaad.github.io/Portfolio/**
+Personal site of Syed Mohammed Saad, software engineer in Pune: **https://syedmdsaad.github.io/Portfolio/**
 
-It covers FinTwin AI (an AI money copilot for young Indian earners), open-source work on Elasticsearch and Apache Lucene, other projects, two published papers, and how to get in touch.
+It covers FinTwin AI (an AI money copilot for young Indian earners), open-source work on Elasticsearch and Apache Lucene, other projects, two papers, research in progress, and how to get in touch.
 
 ## How it's built
 

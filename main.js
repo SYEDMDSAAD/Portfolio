@@ -1,5 +1,5 @@
 /* =========================================================
-   Syed Mohammad Saad · Portfolio
+   Syed Mohammed Saad · Portfolio
    ========================================================= */
 (function () {
   'use strict';
@@ -259,7 +259,9 @@
 
   /* ---------- SEQUENCED TILE ANIMATIONS ---------- */
   var sequences = [
-    { sel: '.vis-forge', items: ['.vf__user', '.vf__bot:not(.vf__ans)', '.vf__steps li:nth-child(1)', '.vf__steps li:nth-child(2)', '.vf__steps li:nth-child(3)', '.vf__steps li:nth-child(4)', '.vf__ans'], at: [0, 900, 1800, 2350, 2900, 3450, 4300], loop: 9500 },
+    { sel: '.vis-twiggy', items: ['.vf__user', '.vf__steps li:nth-child(1)', '.vf__steps li:nth-child(2)', '.vf__steps li:nth-child(3)', '.vf__ans'], at: [0, 900, 1450, 2000, 2900], loop: 8500 },
+    { sel: '.vis-flaky', items: ['.vr__out li:nth-child(1)', '.vr__out li:nth-child(2)', '.vr__out li:nth-child(3)'], at: [500, 1200, 1900], loop: 6500 },
+    { sel: '.vis-forge:not(.vis-twiggy)', items: ['.vf__user', '.vf__bot:not(.vf__ans)', '.vf__steps li:nth-child(1)', '.vf__steps li:nth-child(2)', '.vf__steps li:nth-child(3)', '.vf__steps li:nth-child(4)', '.vf__ans'], at: [0, 900, 1800, 2350, 2900, 3450, 4300], loop: 9500 },
     { sel: '.vis-chat', items: ['.vc__b--in', '.vc__b--out', '.vc__typing'], at: [0, 900, 1900], loop: 5600 },
     { sel: '.vis-tls', items: ['.vt__msg--r', '.vt__msg--l', '.vt__msg--r ~ .vt__msg--r', '.vt__msg--both'], at: [0, 750, 1500, 2400], loop: 6000 },
     { sel: '.vis-voice', items: ['.vv__flight:not(.vv__flight--new)', '.vv__arrow', '.vv__flight--new', '.vv__quote'], at: [200, 1000, 1500, 2300], loop: 7600 },
@@ -464,7 +466,7 @@
   var commands = [
     { g: 'Go to', label: 'FinTwin AI', icon: 'i-arrow', run: go('#fintwin'), k: 'product flagship case study' },
     { g: 'Go to', label: 'Open source', icon: 'i-merge', run: go('#open-source'), k: 'elasticsearch lucene pr' },
-    { g: 'Go to', label: 'Selected work', icon: 'i-arrow', run: go('#work'), k: 'projects forge bluewren' },
+    { g: 'Go to', label: 'Selected work', icon: 'i-arrow', run: go('#work'), k: 'projects twiggy genie flakyroot football forge bluewren' },
     { g: 'Go to', label: 'Research', icon: 'i-file', run: go('#research'), k: 'papers ieee publications rag hybrid search security' },
     { g: 'Go to', label: 'About and journey', icon: 'i-arrow', run: go('#about'), k: 'experience education timeline' },
     { g: 'Go to', label: 'Stack', icon: 'i-arrow', run: go('#stack'), k: 'skills tech' },
@@ -472,8 +474,9 @@
     { g: 'Actions', label: 'Open the FinTwin live demo', icon: 'i-out', run: open('https://fintwin-web-171222129367.asia-south1.run.app'), k: 'try demo' },
     { g: 'Actions', label: 'Watch the FinTwin demo video', icon: 'i-play', run: open('https://www.youtube.com/watch?v=iFBfMJgKjHA'), k: 'youtube 90 second' },
     { g: 'Actions', label: 'Copy email address', icon: 'i-copy', run: function () { copyEmail(); }, k: 'mail' },
-    { g: 'Actions', label: 'Download résumé', icon: 'i-down', run: open('Syed_MohammadSaad_Resume.pdf'), k: 'resume cv pdf' },
-    { g: 'Actions', label: 'Download full CV', icon: 'i-down', run: open('SyedMohammadSaad_CV.pdf'), k: 'resume cv pdf' },
+    { g: 'Actions', label: 'Software engineer résumé', icon: 'i-down', run: open('Syed_Mohammed_Saad_Resume_SDE.pdf'), k: 'resume cv pdf sde download' },
+    { g: 'Actions', label: 'Forward deployed engineer résumé', icon: 'i-down', run: open('Syed_Mohammed_Saad_Resume_FDE.pdf'), k: 'resume cv pdf fde ai download' },
+    { g: 'Actions', label: 'CV (AI security)', icon: 'i-down', run: open('Syed_Mohammed_Saad_CV_AI_Security.pdf'), k: 'resume cv pdf research download' },
     { g: 'Actions', label: 'GitHub profile', icon: 'i-github', run: open('https://github.com/SYEDMDSAAD'), k: 'code' },
     { g: 'Actions', label: 'LinkedIn profile', icon: 'i-linkedin', run: open('https://www.linkedin.com/in/syedmdsaad/'), k: 'connect' },
     { g: 'Actions', label: 'Switch light / dark theme', icon: 'i-sun', run: toggleTheme, k: 'mode colour color' }

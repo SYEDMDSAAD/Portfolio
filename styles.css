@@ -1,5 +1,5 @@
 /* =========================================================
-   Syed Mohammad Saad · Portfolio
+   Syed Mohammed Saad · Portfolio
    ========================================================= */
 
 /* ---------- TOKENS ---------- */
@@ -288,7 +288,7 @@ kbd {
 }
 @keyframes ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
 
-/* "Mohammad" is about 5.3em wide, so the name is sized from its own column
+/* "Mohammed" is about 5.3em wide, so the name is sized from its own column
    (17.4% of it) and the longest word always fits. The vw value is a fallback
    for browsers without container units. */
 .hero__copy { container-type: inline-size; }
@@ -837,6 +837,25 @@ em .w { padding-right: .16em; margin-right: -.16em; }
   padding: 4px 9px; border-radius: 7px; background: var(--surface-3); border: 1px solid var(--line);
 }
 .vf__steps li::before { content: "✓"; color: var(--green); font-weight: 700; }
+
+.vis-twiggy { justify-content: center; gap: 14px; }
+
+/* flakyroot */
+.vis-flaky { display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 22px 24px; }
+.vr__tests { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(8, 1fr); gap: 7px; }
+.vr__tests i { height: 26px; border-radius: 7px; background: var(--surface-3); border: 1px solid var(--line-2); }
+.vr__tests .hit { background: rgba(251, 191, 36, .18); border-color: var(--c-llm); }
+.vr__tests .fail { background: rgba(248, 113, 113, .16); border-color: var(--red); }
+.vr__out { position: relative; z-index: 1; display: grid; gap: 7px; font-family: var(--mono); font-size: 12px; color: var(--text); }
+.vr__out b { display: inline-block; min-width: 88px; font-weight: 400; color: var(--text-3); }
+
+/* football */
+.vis-pitch { display: grid; place-items: center; padding: 18px; color: var(--text-3); }
+.vis-pitch svg { position: relative; z-index: 1; width: 100%; height: 100%; }
+.vp__h, .vp__strip .h { fill: var(--accent-2); }
+.vp__a, .vp__strip .a { fill: var(--c-web); }
+.vp__strip .d { fill: var(--surface-3); }
+.vp__ball { fill: var(--text); }
 
 /* voice */
 .vis-voice { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 22px; padding: 26px; text-align: center; }
