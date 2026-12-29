@@ -199,7 +199,7 @@
 
   <div class="container">
     <dl class="stats reveal">
-      <div class="stat"><dt class="stat__num"><span data-count="1700">1,700</span>+</dt><dd>automated tests in FinTwin</dd></div>
+      <div class="stat"><dt class="stat__num"><span data-count="1850">1,850</span>+</dt><dd>automated tests in FinTwin</dd></div>
       <div class="stat"><dt class="stat__num"><span data-count="27">27</span></dt><dd>pull requests to Elasticsearch &amp; Lucene</dd></div>
       <div class="stat"><dt class="stat__num"><span data-count="2">2</span></dt><dd>published research papers</dd></div>
       <div class="stat"><dt class="stat__num"><span data-count="8.94" data-decimals="2">8.94</span></dt><dd>CGPA, B.E. IT at PICT Pune</dd></div>
@@ -233,6 +233,9 @@
       <div class="sec-actions reveal">
         <a href="https://fintwin-web-171222129367.asia-south1.run.app" target="_blank" rel="noopener" class="btn btn--primary magnetic">
           Try the live demo <svg class="ic"><use href="#i-out"/></svg>
+        </a>
+        <a href="https://www.youtube.com/watch?v=iFBfMJgKjHA" target="_blank" rel="noopener" class="btn btn--ghost magnetic">
+          <svg class="ic"><use href="#i-play"/></svg> 90-second demo video
         </a>
         <a href="https://github.com/SYEDMDSAAD/FinTwin.ai" target="_blank" rel="noopener" class="btn btn--ghost magnetic">
           <svg class="ic"><use href="#i-github"/></svg> Source
@@ -294,8 +297,49 @@
             </div>
           </div>
 
-          <!-- 2: architecture -->
-          <div class="scene scene--arch" data-scene="2">
+          <!-- 2: evals -->
+          <div class="scene scene--eval" data-scene="2">
+            <div class="ev">
+              <div class="ev__head">Copilot eval <span>26 questions × 3 runs</span></div>
+              <div class="ev__row"><span class="ev__name">qwen2.5:3b <small>earlier local model</small></span><b>63%</b><span class="ev__bar"><i style="--n:63"></i></span></div>
+              <div class="ev__row"><span class="ev__name">Gemini <small>as first scored</small></span><b>76%</b><span class="ev__bar"><i style="--n:76"></i></span></div>
+              <div class="ev__row ev__row--top"><span class="ev__name">Gemini <small>graded properly</small></span><b>88%</b><span class="ev__bar"><i style="--n:88"></i></span></div>
+              <div class="ev__split"><span>The rise</span><b>~10 pts code</b><b>~14 pts model</b></div>
+            </div>
+          </div>
+
+          <!-- 3: agents -->
+          <div class="scene scene--agents" data-scene="3">
+            <div class="agents">
+              <ul class="agents__grid">
+                <li>Unusual payments</li><li>UPI payees</li><li>Renewals &amp; price rises</li>
+                <li>Spend Guard</li><li>Salary split</li><li>Card dues</li>
+                <li>Goal contributions</li><li>Budget drafts</li><li>Weekly summary</li>
+              </ul>
+              <div class="agents__ask">
+                <p><small>Budget drafts proposes</small>Set your food budget to ₹7,500?</p>
+                <span class="agents__btns"><span>Not now</span><span class="yes">Approve</span></span>
+              </div>
+              <div class="agents__foot">Nothing changes until you say so</div>
+            </div>
+          </div>
+
+          <!-- 4: credit cards -->
+          <div class="scene scene--cards" data-scene="4">
+            <div class="cc">
+              <div class="cc__sms"><small>SMS from the bank</small>Statement for card ending <mark>4821</mark>: total due <mark>₹18,400</mark>, minimum due <mark>₹920</mark>, pay by <mark>20 Dec</mark>.</div>
+              <div class="cc__card">
+                <span class="cc__num">•••• 4821</span><span class="cc__due">Due 20 Dec</span>
+                <b>₹18,400</b><small>Pay only ₹920 and the rest costs about ₹612 a month in interest</small>
+              </div>
+              <ol class="cc__line">
+                <li><b>15 Dec</b>5 days before</li><li><b>19 Dec</b>1 day before</li><li class="ok"><b>Paid</b>bank confirmed</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- 5: architecture -->
+          <div class="scene scene--arch" data-scene="5">
             <svg class="arch" viewBox="0 0 640 452" role="img" aria-label="FinTwin AI architecture">
               <path id="ae1" class="edge" d="M320 62 V108"/>
               <path id="ae2" class="edge" d="M252 133 H152"/>
@@ -332,8 +376,8 @@
             </svg>
           </div>
 
-          <!-- 3: security -->
-          <div class="scene scene--sec" data-scene="3">
+          <!-- 6: security -->
+          <div class="scene scene--sec" data-scene="6">
             <div class="tokens">
               <div class="tokens__title">Refresh-token family</div>
               <div class="tokens__chain">
@@ -347,16 +391,16 @@
             </div>
           </div>
 
-          <!-- 4: tests -->
-          <div class="scene scene--ci" data-scene="4">
+          <!-- 7: tests -->
+          <div class="scene scene--ci" data-scene="7">
             <div class="ci">
-              <div class="ci__head"><span class="ci__ok"><svg class="ic"><use href="#i-check"/></svg></span>All checks passed<span class="ci__sha">main</span></div>
-              <div class="ci__row"><span class="ci__name">backend · JUnit + Testcontainers</span><span class="ci__bar"><i style="--n:620"></i></span><b>620</b></div>
-              <div class="ci__row"><span class="ci__name">ai-service · pytest</span><span class="ci__bar"><i style="--n:513"></i></span><b>513</b></div>
-              <div class="ci__row"><span class="ci__name">frontend · Vitest</span><span class="ci__bar"><i style="--n:430"></i></span><b>430</b></div>
-              <div class="ci__row"><span class="ci__name">agent service · pytest</span><span class="ci__bar"><i style="--n:118"></i></span><b>118</b></div>
-              <div class="ci__row"><span class="ci__name">identity-service · JUnit</span><span class="ci__bar"><i style="--n:24"></i></span><b>24</b></div>
-              <div class="ci__total"><span>1,705 tests</span><span>6 workflows</span><span>5 Cloud Run services</span></div>
+              <div class="ci__head"><span class="ci__ok"><svg class="ic"><use href="#i-check"/></svg></span>All tests passed<span class="ci__sha">Dec 2026</span></div>
+              <div class="ci__row"><span class="ci__name">backend · JUnit + Testcontainers</span><span class="ci__bar"><i style="--n:672"></i></span><b>672</b></div>
+              <div class="ci__row"><span class="ci__name">ai-service · pytest</span><span class="ci__bar"><i style="--n:533"></i></span><b>533</b></div>
+              <div class="ci__row"><span class="ci__name">frontend · Vitest</span><span class="ci__bar"><i style="--n:477"></i></span><b>477</b></div>
+              <div class="ci__row"><span class="ci__name">identity-service · JUnit</span><span class="ci__bar"><i style="--n:39"></i></span><b>39</b></div>
+              <div class="ci__row"><span class="ci__name">spend-guard · pytest, run locally</span><span class="ci__bar"><i style="--n:151"></i></span><b>151</b></div>
+              <div class="ci__total"><span>1,872 tests</span><span>6 CI + security workflows</span><span>5 Cloud Run services</span></div>
             </div>
           </div>
 
@@ -374,29 +418,50 @@
         <article class="step" data-step="1">
           <span class="step__num">The copilot</span>
           <h3>An AI that looks up your real numbers first.</h3>
-          <p>Ask a money question in plain English, or out loud: say “Hey FinTwin” in the app and it opens the right page and answers in a natural voice. Gemini on Vertex AI runs a tool-calling loop over a read-only data API, so it answers from your income, spending and investments instead of guessing. Personal details are masked before anything reaches the model, and the maths is done in code.</p>
+          <p>Ask a money question in plain English, typed or spoken, and it opens the right page and answers in a natural voice. Gemini on Vertex AI runs a tool-calling loop over a read-only data API, so it answers from your income, spending and investments instead of guessing. Personal details are masked before anything reaches the model, and the maths is done in code.</p>
           <p>The tools have no user-ID parameter, and every question carries a short-lived token signed by the core API, so the model can't be talked into reading someone else's data. An eval suite of real questions, graded by code, measures every prompt or model change.</p>
           <div class="scene-inline" aria-hidden="true"></div>
         </article>
         <article class="step" data-step="2">
+          <span class="step__num">Evals</span>
+          <h3>Measuring the AI, not trusting it.</h3>
+          <p>I built a 26-question eval of the copilot, graded in code with no model judging a model, and ran it 3 times per question. Gemini, as users get it, scored 76%, up from 63% for the earlier local qwen2.5:3b model. Reading every failure showed the grader itself was failing correct answers: it checked the data before the per-month figures were added. Graded properly, Gemini scores <strong>88%</strong>.</p>
+          <p>To separate the effect of the model from the effect of my own code changes, I re-ran qwen on the new code too. On that corrected grading, roughly 10 points of the rise came from the code and 14 from the model. Next: a CI gate that blocks any copilot change that makes answers worse.</p>
+          <div class="scene-inline" aria-hidden="true"></div>
+        </article>
+        <article class="step" data-step="3">
+          <span class="step__num">The agents</span>
+          <h3>Nine agents, one rule: they propose, you decide.</h3>
+          <p>Each agent has one job: spotting an unusual payment, sorting UPI payees, renewals and price rises, a pause before you pay (Spend Guard), splitting salary on payday, credit card dues, goal contributions, budget drafts and a weekly summary.</p>
+          <p>None of them moves money or changes data without your say-so, and every rupee figure is calculated in code, not by the model.</p>
+          <div class="scene-inline" aria-hidden="true"></div>
+        </article>
+        <article class="step" data-step="4">
+          <span class="step__num">Credit cards</span>
+          <h3>Credit cards, without the card number.</h3>
+          <p>When the bank texts or emails a statement, the card agent reads the total, the minimum and the due date, and keeps only the last 4 digits.</p>
+          <p>It reminds you 5 days and 1 day before the due date, shows what paying only the minimum would cost, marks the bill paid when the bank confirms it, and sets card bills aside first on salary day.</p>
+          <div class="scene-inline" aria-hidden="true"></div>
+        </article>
+        <article class="step" data-step="5">
           <span class="step__num">Architecture</span>
           <h3>Five services, one rule.</h3>
           <p><strong>Java owns the data, Python owns the thinking.</strong> A React 19 web app (also shipped as an Android app), a Spring Boot 3.5 core API on Java 21, a separate identity service, a FastAPI AI service with no database access of its own, and a Google ADK agent service that checks spending before it happens. PostgreSQL underneath, with 32 Flyway migrations.</p>
           <p>When the model needs a user's transactions it has to ask the core API, which decides what that user may see.</p>
           <div class="scene-inline" aria-hidden="true"></div>
         </article>
-        <article class="step" data-step="3">
+        <article class="step" data-step="6">
           <span class="step__num">Security</span>
           <h3>Built assuming someone will try.</h3>
           <p>JWT with refresh-token rotation and reuse detection: a replayed token revokes the whole family. TOTP 2FA with replay protection, Google sign-in, account lockout, and RBAC through a custom Spring Security permission evaluator.</p>
           <p>Sensitive fields are encrypted with AES-256-GCM, with an HMAC blind index so encrypted emails can still be looked up. Rate limits per IP and per user, plus a daily AI allowance.</p>
           <div class="scene-inline" aria-hidden="true"></div>
         </article>
-        <article class="step" data-step="4">
+        <article class="step" data-step="7">
           <span class="step__num">Reliability</span>
           <h3>Made to keep running.</h3>
-          <p>Resilience4j circuit breakers around the AI: when the model is down, forecasts fall back to a statistical calculation and the app says plainly that AI is offline. Caffeine caching, HikariCP tuning, N+1 fixes and paginated batch jobs.</p>
-          <p>Over 1,700 automated tests, including Testcontainers on real PostgreSQL. Six GitHub Actions workflows including security scanning, and every service containerised and running on Google Cloud Run.</p>
+          <p>Over 1,850 automated tests, including Testcontainers on real PostgreSQL, and six CI and security workflows on GitHub Actions.</p>
+          <p>An end-to-end test of the card flow caught two bugs before users did: paying a card bill was being counted as income, and the alerts bell didn't refresh after a card change.</p>
           <div class="scene-inline" aria-hidden="true"></div>
         </article>
       </div>
@@ -663,6 +728,50 @@
         <p>An intrusion detection system that separates attack traffic from normal flows with MLP and LSTM models, over 99% accurate on CIC-IDS benchmarks, plus a review of methods and the datasets the field trains on.</p>
       </article>
     </div>
+
+    <article class="paper study reveal" data-tilt>
+      <svg class="paper__art" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.4" opacity=".55">
+          <path d="M62 50 C90 50 100 80 128 80 M62 74 C90 74 100 100 128 100 M62 126 C90 126 100 100 128 100 M62 150 C90 150 100 120 128 120"/>
+        </g>
+        <g fill="currentColor">
+          <rect x="22" y="46" width="40" height="8" rx="4"/><rect x="22" y="70" width="30" height="8" rx="4"/><rect x="22" y="122" width="40" height="8" rx="4"/><rect x="22" y="146" width="30" height="8" rx="4"/>
+          <rect x="128" y="76" width="48" height="8" rx="4"/><rect x="128" y="96" width="40" height="8" rx="4"/><rect x="128" y="116" width="32" height="8" rx="4"/>
+        </g>
+        <g class="packets" fill="currentColor"><circle r="3"><animateMotion dur="2.4s" repeatCount="indefinite" path="M62 50 C90 50 100 80 128 80"/></circle><circle r="3"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M62 150 C90 150 100 120 128 120"/></circle></g>
+      </svg>
+      <div class="paper__venue"><span class="badge-ieee badge-ieee--now">In progress</span> Independent research · Dec 2026 – present · sole author</div>
+      <h3>Security of hybrid search in RAG systems</h3>
+      <p class="study__lede">How the step that merges keyword and vector search results in RAG systems decides what a language model gets to read, and how an attacker could exploit it.</p>
+      <p>Retrieval-augmented generation (RAG) systems increasingly use <em>hybrid search</em>: they run a keyword search (BM25) and a vector search, then merge (“fuse”) the two result lists. Research on poisoning RAG has mostly studied vector search alone. This project studies the fusion step itself: how real open-source search engines fuse results by default, how an attacker who plants documents could take advantage of those defaults, and how to detect such documents at retrieval time without extra LLM calls.</p>
+      <div class="study__cols">
+        <div>
+          <h4>What I've done so far</h4>
+          <ul>
+            <li>Built a reproducible testbed on public benchmark datasets (BEIR SciFact and NFCorpus), with BM25 and a dense embedding model (bge-small), driven by config files with logged commands.</li>
+            <li>Audited the hybrid-search fusion of four open-source engines (Qdrant, Weaviate, OpenSearch, Milvus), each running locally in Docker, by reading their source code and testing them live.</li>
+            <li>Wrote Python reimplementations of each engine's fusion. Given each engine's own result lists, they reproduce its fused rankings exactly (bit-identical scores and the same order, ties included) across tens of thousands of result pages.</li>
+            <li>Backed the code with 167 automated tests (pytest), including checks against real Java for one engine's floating-point and tie-breaking behaviour.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>What the audit shows so far</h4>
+          <ul>
+            <li>Engines that all call their fusion “hybrid search” or “RRF” use very different defaults: the fusion constant, how many candidates they merge, how they normalize scores, and how they break ties.</li>
+            <li>In some engines, the number of results an application asks for changes which documents reach the top 10, for most queries.</li>
+            <li>What a client library sends by default does not always match the server's documented default.</li>
+          </ul>
+          <h4>Next steps</h4>
+          <p>A fusion-aware poisoning attack, a lightweight retrieval-time detector (tested against an attacker who knows it exists), and responsible disclosure of any engine-specific issues to their maintainers before publication.</p>
+        </div>
+      </div>
+      <div class="tile__meta"><span>Python</span><span>Information retrieval (BM25, HNSW, rank fusion)</span><span>Docker</span><span>REST APIs</span><span>Reading Go / Java / Rust / C++ source of search engines</span><span>pytest</span><span>Reproducible experiment design</span></div>
+      <div class="study__notes">
+        <p>All experiments run only on locally built indexes over public datasets, never against live or third-party systems.</p>
+        <p>Implemented with the help of AI coding assistants; I designed the study, and I review and verify every result.</p>
+        <p>Code and paper will be released with the publication.</p>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -700,7 +809,7 @@
         <li class="tl reveal">
           <span class="tl__when">Jun 2026 · now</span>
           <h3>Building FinTwin AI</h3>
-          <p>Designed, built and run an AI money copilot, from the schema to the Google Cloud deploy and the Android app. Added investment tracking (XIRR, tax-loss harvesting), AI agents and a voice assistant. Live in public beta.</p>
+          <p>Designed, built and run an AI money copilot, from the schema to the Google Cloud deploy and the Android app. Added investment tracking (XIRR, tax-loss harvesting), nine AI agents including credit card reminders, and an eval that measures the copilot's answers. Live in public beta with 20–25 users.</p>
         </li>
         <li class="tl reveal">
           <span class="tl__when">Feb 2026 · May 2026</span>
